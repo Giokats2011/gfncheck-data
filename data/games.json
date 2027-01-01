@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-12-29",
+ "version": 4,
+ "updated": "2027-01-01",
  "note": "Official NVIDIA GeForce NOW catalogue (GR) via api-prod.nvidia.com; curated negatives merged.",
  "games": [
   {
@@ -3170,6 +3170,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Another%20Lost%20Phone%3A%20Laura%27s%20Story"
   },
   {
+   "title": "Another World – 20th Anniversary Edition",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Another+World+%E2%80%93+20th+Anniversary+Edition",
+   "epicSearch": "https://store.epicgames.com/browse?q=Another%20World%20%E2%80%93%2020th%20Anniversary%20Edition"
+  },
+  {
    "title": "Antagonist",
    "supported": true,
    "stores": [
@@ -4721,6 +4732,17 @@
    "installToPlay": true,
    "steamSearch": "https://store.steampowered.com/search/?term=Astro+Colony",
    "epicSearch": "https://store.epicgames.com/browse?q=Astro%20Colony"
+  },
+  {
+   "title": "Astro Duel 2",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Astro+Duel+2",
+   "epicSearch": "https://store.epicgames.com/browse?q=Astro%20Duel%202"
   },
   {
    "title": "Astrometica",
@@ -11196,6 +11218,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=City%20Transport%20Simulator%3A%20Tram"
   },
   {
+   "title": "Citystate Metropolis",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Citystate+Metropolis",
+   "epicSearch": "https://store.epicgames.com/browse?q=Citystate%20Metropolis"
+  },
+  {
    "title": "Civil Purgatory",
    "supported": true,
    "stores": [
@@ -13257,6 +13290,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Crumble"
   },
   {
+   "title": "Crunky's Critter Collector",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Crunky%27s+Critter+Collector",
+   "epicSearch": "https://store.epicgames.com/browse?q=Crunky%27s%20Critter%20Collector"
+  },
+  {
    "title": "Crunky's Fun Rager",
    "supported": true,
    "stores": [
@@ -14254,6 +14298,17 @@
    "installToPlay": true,
    "steamSearch": "https://store.steampowered.com/search/?term=DARQ%3A+Complete+Edition",
    "epicSearch": "https://store.epicgames.com/browse?q=DARQ%3A%20Complete%20Edition"
+  },
+  {
+   "title": "Darts Player Simulator",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Darts+Player+Simulator",
+   "epicSearch": "https://store.epicgames.com/browse?q=Darts%20Player%20Simulator"
   },
   {
    "title": "Darwin Project",
@@ -21539,6 +21594,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Farmer%27s%20Diary"
   },
   {
+   "title": "Farmer's Dynasty 2",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Any",
+   "installToPlay": false,
+   "steamSearch": "https://store.steampowered.com/search/?term=Farmer%27s+Dynasty+2",
+   "epicSearch": "https://store.epicgames.com/browse?q=Farmer%27s%20Dynasty%202"
+  },
+  {
    "title": "Farmer's Father: Save the Innocence",
    "supported": true,
    "stores": [
@@ -22019,8 +22085,8 @@
    "stores": [
     "Steam"
    ],
-   "tier": "Performance+",
-   "installToPlay": true,
+   "tier": "Any",
+   "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=Finals+Week+%E2%9C%8D%F0%9F%8F%BB",
    "epicSearch": "https://store.epicgames.com/browse?q=Finals%20Week%20%E2%9C%8D%F0%9F%8F%BB"
   },
@@ -24931,6 +24997,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Golf%20Gang"
   },
   {
+   "title": "Golf It!",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Golf+It%21",
+   "epicSearch": "https://store.epicgames.com/browse?q=Golf%20It%21"
+  },
+  {
    "title": "Golf With Your Friends",
    "supported": true,
    "stores": [
@@ -27412,8 +27489,8 @@
    "stores": [
     "Steam"
    ],
-   "tier": "Performance+",
-   "installToPlay": true,
+   "tier": "Any",
+   "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=Here+Comes+the+Horde",
    "epicSearch": "https://store.epicgames.com/browse?q=Here%20Comes%20the%20Horde"
   },
@@ -31270,6 +31347,17 @@
    "installToPlay": true,
    "steamSearch": "https://store.steampowered.com/search/?term=KILLBUG",
    "epicSearch": "https://store.epicgames.com/browse?q=KILLBUG"
+  },
+  {
+   "title": "KILLDOZER SIMULATOR",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=KILLDOZER+SIMULATOR",
+   "epicSearch": "https://store.epicgames.com/browse?q=KILLDOZER%20SIMULATOR"
   },
   {
    "title": "Killer Frequency",
@@ -38603,6 +38691,17 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Necrosis%3A%20Dawn%20of%20Dread"
   },
   {
+   "title": "Necrosis: Last Dispatch Demo",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Necrosis%3A+Last+Dispatch+Demo",
+   "epicSearch": "https://store.epicgames.com/browse?q=Necrosis%3A%20Last%20Dispatch%20Demo"
+  },
+  {
    "title": "NEDRA",
    "supported": true,
    "stores": [
@@ -42873,6 +42972,7 @@
    "title": "Permafrost",
    "supported": true,
    "stores": [
+    "GOG",
     "Steam"
    ],
    "tier": "Performance+",
@@ -43867,6 +43967,17 @@
    "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=Poker+Club",
    "epicSearch": "https://store.epicgames.com/browse?q=Poker%20Club"
+  },
+  {
+   "title": "Police Chief Simulator",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Police+Chief+Simulator",
+   "epicSearch": "https://store.epicgames.com/browse?q=Police%20Chief%20Simulator"
   },
   {
    "title": "Police Simulator: Patrol Officers",
@@ -46881,8 +46992,8 @@
    "stores": [
     "Steam"
    ],
-   "tier": "Performance+",
-   "installToPlay": true,
+   "tier": "Any",
+   "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=Rejected+Draft",
    "epicSearch": "https://store.epicgames.com/browse?q=Rejected%20Draft"
   },
@@ -47377,6 +47488,17 @@
    "installToPlay": true,
    "steamSearch": "https://store.steampowered.com/search/?term=Retro+Arcade+Shop+Simulator+%28Demo%29",
    "epicSearch": "https://store.epicgames.com/browse?q=Retro%20Arcade%20Shop%20Simulator%20%28Demo%29"
+  },
+  {
+   "title": "Retro District - Game Store Simulator",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=Retro+District+-+Game+Store+Simulator",
+   "epicSearch": "https://store.epicgames.com/browse?q=Retro%20District%20-%20Game%20Store%20Simulator"
   },
   {
    "title": "Retro Football Boss",
@@ -50087,6 +50209,7 @@
    "title": "Sea of Stars: Sunset Edition",
    "supported": true,
    "stores": [
+    "Epic",
     "Steam",
     "Xbox"
    ],
@@ -62661,6 +62784,7 @@
    "title": "The Survivalists",
    "supported": true,
    "stores": [
+    "Epic",
     "Steam"
    ],
    "tier": "Any",
@@ -63024,6 +63148,17 @@
    "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=The+Walking+Dead%3A+The+Telltale+Definitive+Series",
    "epicSearch": "https://store.epicgames.com/browse?q=The%20Walking%20Dead%3A%20The%20Telltale%20Definitive%20Series"
+  },
+  {
+   "title": "The Water Listens",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=The+Water+Listens",
+   "epicSearch": "https://store.epicgames.com/browse?q=The%20Water%20Listens"
   },
   {
    "title": "The Whispering Bones Demo",
@@ -66113,6 +66248,39 @@
    "epicSearch": "https://store.epicgames.com/browse?q=Truckful"
   },
   {
+   "title": "True Fear: Forsaken Souls Part 1",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=True+Fear%3A+Forsaken+Souls+Part+1",
+   "epicSearch": "https://store.epicgames.com/browse?q=True%20Fear%3A%20Forsaken%20Souls%20Part%201"
+  },
+  {
+   "title": "True Fear: Forsaken Souls Part 2",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=True+Fear%3A+Forsaken+Souls+Part+2",
+   "epicSearch": "https://store.epicgames.com/browse?q=True%20Fear%3A%20Forsaken%20Souls%20Part%202"
+  },
+  {
+   "title": "True Fear: Forsaken Souls Part 3",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=True+Fear%3A+Forsaken+Souls+Part+3",
+   "epicSearch": "https://store.epicgames.com/browse?q=True%20Fear%3A%20Forsaken%20Souls%20Part%203"
+  },
+  {
    "title": "True Virus",
    "supported": true,
    "stores": [
@@ -66653,6 +66821,17 @@
    "installToPlay": true,
    "steamSearch": "https://store.steampowered.com/search/?term=Ultimate+Fishing%C2%AE+Simulator+3+%28Demo%29",
    "epicSearch": "https://store.epicgames.com/browse?q=Ultimate%20Fishing%C2%AE%20Simulator%203%20%28Demo%29"
+  },
+  {
+   "title": "Ultimate Hunting®",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": false,
+   "steamSearch": "https://store.steampowered.com/search/?term=Ultimate+Hunting%C2%AE",
+   "epicSearch": "https://store.epicgames.com/browse?q=Ultimate%20Hunting%C2%AE"
   },
   {
    "title": "Ultimate KovaaK’s Challenge",
@@ -67707,6 +67886,17 @@
    "installToPlay": false,
    "steamSearch": "https://store.steampowered.com/search/?term=VEIN",
    "epicSearch": "https://store.epicgames.com/browse?q=VEIN"
+  },
+  {
+   "title": "VEKARRA",
+   "supported": true,
+   "stores": [
+    "Steam"
+   ],
+   "tier": "Performance+",
+   "installToPlay": true,
+   "steamSearch": "https://store.steampowered.com/search/?term=VEKARRA",
+   "epicSearch": "https://store.epicgames.com/browse?q=VEKARRA"
   },
   {
    "title": "Velocity - Midnight Run",
